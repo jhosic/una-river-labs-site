@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Una River Labs</title>
+<meta name="description" content="Una River Labs LLC is a small independent software studio building focused mobile apps.">
+<style>
+  :root {
+    --bg: #0d1517;
+    --panel: #132024;
+    --text: #e8f0ee;
+    --muted: #9db8b2;
+    --accent: #4fc3a1;
+    --accent-2: #2e7d6b;
+    --line: rgba(157, 184, 178, 0.18);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  .river {
+    height: 6px;
+    background: linear-gradient(90deg, var(--accent-2), var(--accent), #7fd8c0, var(--accent), var(--accent-2));
+    background-size: 200% 100%;
+    animation: flow 9s linear infinite;
+  }
+  @keyframes flow {
+    from { background-position: 0% 0; }
+    to { background-position: 200% 0; }
+  }
+  main {
+    flex: 1;
+    width: min(880px, 92vw);
+    margin: 0 auto;
+    padding: 72px 0 56px;
+  }
+  .kicker {
+    text-transform: uppercase;
+    letter-spacing: 0.22em;
+    font-size: 0.78rem;
+    color: var(--accent);
+    margin-bottom: 14px;
+  }
+  h1 {
+    font-size: clamp(2.4rem, 6vw, 3.8rem);
+    line-height: 1.08;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 20px;
+  }
+  .lede {
+    font-size: 1.18rem;
+    color: var(--muted);
+    max-width: 640px;
+    margin-bottom: 48px;
+  }
+  .apps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 18px;
+    margin-bottom: 56px;
+  }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 26px 24px;
+  }
+  .card h2 {
+    font-size: 1.25rem;
+    margin-bottom: 8px;
+  }
+  .card p { color: var(--muted); font-size: 0.98rem; }
+  .tag {
+    display: inline-block;
+    margin-top: 16px;
+    font-size: 0.78rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 3px 10px;
+  }
+  .about { max-width: 640px; margin-bottom: 48px; }
+  .about h2 { font-size: 1.4rem; margin-bottom: 10px; }
+  .about p { color: var(--muted); }
+  .contact a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent-2);
+  }
+  .contact a:hover { color: #7fd8c0; }
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 22px 0 30px;
+    width: min(880px, 92vw);
+    margin: 0 auto;
+    color: var(--muted);
+    font-size: 0.88rem;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+</style>
+</head>
+<body>
+<div class="river"></div>
+<main>
+  <p class="kicker">Independent software studio</p>
+  <h1>Una River Labs</h1>
+  <p class="lede">We build small, focused apps that do one thing well — no bloat, no dark patterns, no accounts you don't need.</p>
+
+  <section class="apps">
+    <div class="card">
+      <h2>EpCal</h2>
+      <p>Track the shows you watch and never miss an episode. Your calendar, organized around what you actually follow.</p>
+      <span class="tag">Mobile app</span>
+    </div>
+    <div class="card">
+      <h2>InstaTab</h2>
+      <p>Our next app, currently in development. More soon.</p>
+      <span class="tag">In development</span>
+    </div>
+  </section>
+
+  <section class="about">
+    <h2>About</h2>
+    <p>Una River Labs LLC is a small software company based in Arizona. The Una is a river in Bosnia and Herzegovina, known for water so clear you can see straight to the bottom. That's the standard we build to: clear, honest software.</p>
+  </section>
+
+  <p class="contact">Get in touch: <a href="mailto:hello@unariverlabs.com">hello@unariverlabs.com</a></p>
+</main>
+<footer>
+  <span>&copy; 2026 Una River Labs LLC</span>
+  <span>Arizona, USA</span>
+</footer>
+</body>
+</html>
